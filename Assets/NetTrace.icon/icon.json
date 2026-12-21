@@ -1,0 +1,13 @@
+{
+  "fill" : { "linear-gradient" : ["display-p3:0.00000,0.83000,0.82000,1.00000","display-p3:0.16000,0.09000,0.75000,1.00000"] },
+  "groups" : [
+    {
+      "layers" : [
+        { "image-name" : "Trace.svg", "name" : "Trace" }
+      ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.48 },
+      "translucency" : { "enabled" : true, "value" : 0.86 }
+    }
+  ],
+  "supported-platforms" : { "squares" : "shared" }
+}
